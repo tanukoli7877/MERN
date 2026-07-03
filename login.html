@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  
+    <div class="container">
+    <div class="col1">
+      <img src="images.jpg" alt="" id="img">
+    </div>
+    <div class="col2">
+      <h1>Create an account</h1>
+      <p>Already have an account? <a href="#">Log in</a> </p>
+      <div class="row">
+      <input type="text" placeholder="First Name">
+      <input type="text" placeholder="Last Name">
+      </div>
+      <input type="email" placeholder="Email"> 
+      <input type="password" placeholder="Enter your password" class="password" > 
+      <label class="check">
+      <input type="checkbox">
+      I agree to the
+      <a href="#">Terms & Conditions</a>
+      </label>      
+      <button class="btn" onclick="popup()">Create account</button>
+      <div class="or">
+      Or Register With
+      </div>
+      <div class="social">
+      <button>Google</button>
+      <button>Apple</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    function popup(){
+  alert("Account created")
+    }
+  </script>
+</body>
+</html>
